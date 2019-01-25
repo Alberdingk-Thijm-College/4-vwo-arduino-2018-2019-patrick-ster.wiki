@@ -1,1 +1,1 @@
-n
+We hebben een kruispunt gemaakt met een buslijn. Het verschil tussen een normaal kruispunt zonder buslijn en een kruispunt met buslijn. Is dat wanneer de bus aankomt op het kruispunt hij voorrang krijgt en dus als eerst volgende aan de beurt is. Wanneer de bus het kruispunt overgestoken is gaat het stoplicht op groen dat als eerst volgende zou gaan wanneer de bus er niet was geweest. Dus het rondje gaat verder waar het onderbroken werd. Zodat De auto's die net aan de beurt zouden komen weer een heel rondje mogen wachten als er een bus aankomt. 
